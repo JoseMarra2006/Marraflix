@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo de Séries</title>
+
+    <!-- TODO: garantir que a pasta css/ existe e o arquivo style.css também -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <h1 class="logo">MARRAFLIX</h1>
+            <input type="text"  id="pesquisa" class="busca" placeholder="Buscar séries...">
+            <nav>
+                <ul class="menu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#series">Séries</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção destaque -->
+    <section id="inicio" class="secao destaque">
+        <div class="container destaque-conteudo">
+            <div class="destaque-texto">
+                <h2>Um site para maratonar sem parar</h2>
+                <p>Descubra filmes e séries novas todos os dias.</p>
+
+                <!-- Filtros visuais de gêneros (não precisam funcionar) -->
+                <div class="filtros">
+                    <!-- TODO: trocar ou adicionar gêneros -->
+                    <button class="filtro" data-filtro="Todos">Todos</button>
+                    <button class="filtro" data-filtro="Ação">Ação</button>
+                    <button class="filtro" data-filtro="Comédia">Comédia</button>
+                    <button class="filtro" data-filtro="Drama">Drama</button>
+                    <button class="filtro" data-filtro="Terror">Terror</button>
+                    <button class="filtro" data-filtro="Anime">Anime</button>
+                    <button class="filtro" data-filtro="Ficção Científica">Ficção Científica</button>
+                    <button class="filtro" data-filtro="Romance">Romance</button>
+                </div>
+            </div>
+
+            <div class="destaque-imagem">
+                <!-- TODO: trocar por uma imagem relacionada a séries -->
+                <img src="https://via.placeholder.com/400x250" alt="Imagem de séries">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção catálogo de séries -->
+    <section id="series" class="secao secao-cinza">
+        <div class="container">
+            <h2>Séries em destaque</h2>
+
+            <div class="grid-series">
+                <!-- Card 1 -->
+                <div class="card-serie" data-genero="Drama" data-link="https://youtu.be/cUnkjEIW2-o?si=DvnF_Z9np-65beoI">
+                    <!-- TODO: trocar os dados da série -->
+                    <img src="https://acdn-us.mitiendanube.com/stores/001/906/212/products/11-37ea10264db6c4d64016659282759651-480-0.webp" alt="Suits">
+                    <h3>Suits</h3>
+                    <p class="genero">Gênero: Drama</p>
+                    <p class="descricao">
+                        A trama segue Harvey Specter, um dos melhores advogados de NY, que contrata Mike Ross, um jovem brilhante com memória fotográfica, mas que abandonou a faculdade e não tem diploma de direito. Eles formam uma dupla imbatível, ganhando casos complexos enquanto tentam esconder o segredo de Mike da firma Pearson Hardman. 
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-serie" data-genero="Ficção Científica" data-link="https://youtu.be/RMmGQNNl164?si=KIb1QjTq5was8kVX">
+                    <img src="https://cdn.europosters.eu/image/750/132237.jpg" alt="Stranger Things">
+                    <h3>Stranger Things</h3>
+                    <p class="genero">Gênero: Ficção Científica</p>
+                    <p class="descricao">
+                        Na década de 1980, um grupo de amigos se envolve em uma série de eventos sobrenaturais na pacata cidade de Hawkins. Eles enfrentam criaturas monstruosas, agências secretas do governo e se aventuram em dimensões paralelas.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-serie" data-genero="Ficção Científica" data-link="https://youtu.be/uw72J3WYxLI?si=GiKeEATqK6W3HtFa">
+                    <img src="https://imusic.b-cdn.net/images/item/original/706/5051561039706.jpg?doctor-who-the-complete-sixth-2014-doctor-who-the-complete-series-6-repack-dvd&class=scaled&v=1415112390" alt="Doctor Who">
+                    <h3>Doctor Who</h3>
+                    <p class="genero">Gênero: Ficcão Científica</p>
+                    <p class="descricao">
+                        A série acompanha Doctor, cientista de um planeta distante que viaja no tempo a bordo da TARDIS, uma nave que muda sua forma de acordo com seus arredores. Doctor também é capaz de alterar sua própria aparência.
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero="Comédia" data-link="https://youtu.be/WBb3fojgW0Q?si=DFg7KzWFHKBxQq_D">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZjgzY2QyNzItNDhhYi00ZWIwLWFjN2UtZDJkN2MxYWNjMmJjXkEyXkFqcGc@._V1_.jpg" alt="Big Bang: A Teoria">
+                    <h3>Big Bang: A Teoria</h3>
+                    <p class="genero">Gênero: Comédia</p>
+                    <p class="descricao">
+                        Os melhores amigos e companheiros de apartamento Leonard e Sheldon são físicos que trabalham no Instituto Tecnológico da Califórnia (Caltech) e são capazes de explicar a todo mundo mais do que gostariam de saber sobre física quântica, mas superar as situações sociais mais básicas, especialmente aquelas envolvendo mulheres, os deixa completamente perdidos. Que sorte quando a gostosa garçonete/atriz aspirante Penny se muda para o apartamento ao lado. Wolowitz e Koothrappali, também da Caltech, são vistos frequentemente passando o tempo com Leonard e Sheldon. Será que os mundos vão se colidir? Será que Einstein teorizava na floresta?
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero=" Ficção Científica, Anime" data-link="https://youtu.be/AYlksPeSXrs?si=0iMXFCqwWPmIo6Ny">
+                    <img src="https://m.media-amazon.com/images/I/71b0kmOnLHL._AC_UF894,1000_QL80_.jpg" alt="Fullmetal Alchemist: Brotherhood">
+                    <h3>Fullmetal Alchemist: Brotherhood</h3>
+                    <p class="genero">Gênero: Ficção Científica, Anime</p>
+                    <p class="descricao">
+                        Edward e Alphonse querem restaurar seus corpos e para isto eles precisam achar a pedra Filosofal.
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero="Terror" data-link="https://youtu.be/JCCssUOtn2E?si=-AHDPWUN1ohgDzrm">
+                    <img src="https://br.web.img2.acsta.net/pictures/19/06/11/21/33/0075880.jpg" alt="DARK">
+                    <h3>DARK</h3>
+                    <p class="genero">Gênero: Terror</p>
+                    <p class="descricao">
+                        Os mistérios sombrios de uma pequena cidade alemã são expostos quando duas crianças desaparecem. Enquanto as famílias procuram os dois desaparecidos, eles descobrem uma trama de indivíduos conectados com a história conturbada da cidade.
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero="Terror" data-link="https://youtu.be/31A0DqX6jHI?si=_v7QeMWCtAzUjtsQ">
+                    <img src="https://m.media-amazon.com/images/I/91vVs1-bdkS._AC_UF894,1000_QL80_.jpg" alt="Supernatural">
+                    <h3>Supernatural</h3>
+                    <p class="genero">Gênero: Terror</p>
+                    <p class="descricao">
+                        Os irmãos Sam e Dean Winchester encaram cenários sinistros caçando monstros, mas velhos truques, armas e esconderijos não funcionam mais. Traídos pelos amigos, os irmãos precisam colaborar enquanto enfrentam novos inimigos.  
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero="Drama" data-link="https://youtu.be/cu2ApTImBKc?si=6Za0bu0eYdJTfosy">
+                    <img src="https://m.media-amazon.com/images/I/81JZUO74yYL._AC_UF1000,1000_QL80_.jpg" alt="The Walking Dead">
+                    <h3>The Walking Dead</h3>
+                    <p class="genero"> Gênero: Drama</p>
+                    <p class="descricao">
+                        Baseado na história em quadrinhos escrita por Robert Kirkman, este drama potente e visceral retrata a vida nos Estados Unidos pós-apocalíptico. Um grupo de sobreviventes, liderado pelo policial Rick Grimes, segue viajando em busca de uma nova moradia segura e distante dos mortos-vivos. A pressão para permanecerem vivos e lutarem pela sobrevivência faz com que muitos do grupo sejam submetidos às mais profundas formas de crueldade humana. Rick acaba descobrindo que o tão assustador desespero pela subsistência pode ser ainda mais fatal do que os próprios mortos-vivos que os rodeiam.
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero="Romance" data-link="https://youtu.be/BmVmhjjkN4E?si=cGQjLEG-VSRHlU0x">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMmNjOWQzYmYtNGYxOS00MjVkLTg1MWUtMTkzMGE0MDgwNzQ5XkEyXkFqcGc@._V1_.jpg" alt="The Vampire Diaries">
+                    <h3>The Vampire Diaries</h3>
+                    <p class="genero">Gênero: Romance</p>
+                    <p class="descricao">
+                        Alguns meses depois que seus pais são mortos em um trágico acidente de carro, Elena Gilbert e seu irmão Jeremy tentam aplacar sua dor. Para Elena, que sempre foi popular e envolvida com a escola e amigos, é uma luta esconder sua tristeza do mundo. Ela se vê atraída por um novo estudante bonitão e misterioso, Stefan, sem saber que o jovem é um vampiro centenário fazendo o melhor para viver em paz entre os humanos. Seu irmão Damon, porém, é o típico estereótipo de vampiro, incluindo a violência e a brutalidade. Os irmãos travam uma guerra pelas almas de Elena e de todos na pequena cidade do estado da Virginia. Baseado na série de livros de by L.J. Smith.
+                    </p>
+                </div>
+
+                <div class="card-serie" data-genero="Ação" data-link="https://youtu.be/xdBWrkcmMwU?si=o7xV-mCbjEzbwfJx"> 
+                    <img src="https://m.media-amazon.com/images/M/MV5BMDc4M2NkMDMtNWM0NC00ZmFlLTkwYTQtYWFkYzA2MTJlOTg2XkEyXkFqcGc@._V1_.jpg" alt="LOKI">
+                    <h3>LOKI</h3>
+                    <p class="genero">Gênero: Ação</p>
+                    <p class="descricao">
+                        Usando o tesseract que roubou durante a missão dos Vingadores para recuperar as Joias do Infinito, Loki começa a pular no tempo e interfere em momentos importantes da história, chamando a atenção da Autoridade de Variância Temporal.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="secao">
+        <div class="container">
+            <h2>Sobre o catálogo</h2>
+            <p>
+              Este site tem como objetivo a demonstração do uso de HTML e CSS para sites reais e utilizáveis, como este exemplo de site de catálogos de séries.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="secao secao-cinza">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Quer enviar sugestões de séries?</p>
+            <ul class="lista-contato">
+                <li><strong>Email:</strong> marraflix@hotmail.com</li>
+                <li><strong>Instagram:</strong> marra_flix</li>
+                <li><strong>TikTok:</strong> M4rraFl1x</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 - Marra Int. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <div id="modal-serie" class="modal-overlay">
+        <div class="modal-background"></div>
+        <div class="modal-content">
+            <button id="fechar-modal" class="btn-fechar">&times;</button>
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-sinopse"></p>
+
+            <a id="btn-trailer" class="btn-trailer" href="#" target="_blank">
+                ▶ Assistir Trailer
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
